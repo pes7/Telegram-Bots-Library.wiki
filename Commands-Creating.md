@@ -1,4 +1,36 @@
 # First of all
+## We have some base types of Command:
+``` c#
+    public enum TypeOfCommand {
+        Standart,
+        Query,
+        InlineQuery,
+        AllwaysInWebHook,
+        Service,
+        Photo
+    }
+```
+## We have some base Type of Access to Commands:
+```c#
+    public enum TypeOfAccess{
+        Public,
+        Hide,
+        Admin,
+        Named
+    }
+```
+### Standart
+This is command that provide you with trigger of simple text message to bot or in chat with bot. Standart command creates with <b>Action<Message, IBot, List<ArgC>></b> parameter.<br>
+### Photo
+As a message message but it contains Image
+### Query 
+This is command that calls when bot reacive Query from buttons and etc. Query command creates with <b>Action<CallbackQuery, IBot></b> parameter.</br>
+### InlineQuery
+This command calls when reacive Query from inline buttons and etc. InlineQuery command creates with <b>Action<InlineQuery, IBot></b> parameter.</br>
+### AllwaysInWebHook
+This type of command uses allways when any Update entere in WebHook. AllwaysInWebHook command creates with <b>Action<Update, IBot, List<ArgC>></b> parameter.<br>
+### Service
+This type of command uses for Service Messages from Telegram. Service command creates with <b>Action<Update, IBot></b> parameter.<br>
 ## We have some types of command bases
 * Common Synk Command
 * Query Synk Command for Inline Messages
@@ -16,15 +48,6 @@ Action<Telegram.Bot.Types.Message, IBot, List<ArgC>> act, //Action of command
  string commandName = null, //String name of command for alternative input
  string descr = null, //Description of command
  bool clearcommand = true) //Clear command after input or nope
-```
-## We have some base Type of Access to Commands:
-```c#
-    public enum TypeOfAccess{
-        Public,
-        Hide,
-        Admin,
-        Named
-    }
 ```
 ### 1. (command from module)
 ```c#
