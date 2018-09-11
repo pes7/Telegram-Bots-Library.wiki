@@ -3,3 +3,4 @@
 1. Install Library
 2. Add to References Telegram.Bot
 3. Add to References Pes7BotCrator
+[Next Page](https://github.com/pes7/Telegram-Bots-Library/wiki/Start-Bot#startup)
