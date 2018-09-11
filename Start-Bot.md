@@ -19,3 +19,7 @@ Yes, some modules have their own commands.
             Bot.SynkCommands.Add(Bot.GetModule<Statistic>().CommandHelp);
             Bot.SynkCommands.Add(Bot.GetModule<Statistic>().CommandRuntime);
 ```
+# In the end
+```c#
+Bot.Start();
+```
