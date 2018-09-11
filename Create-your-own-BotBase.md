@@ -132,3 +132,5 @@ public class Bot : BotBase
         }
     }
 ```
+
+[Next Page](https://github.com/pes7/Telegram-Bots-Library/wiki/Commands-Creating#first-of-all)
