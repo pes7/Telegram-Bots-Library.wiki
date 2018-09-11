@@ -24,3 +24,4 @@
                       new TRM()
                   }
   ```
+[Next Page](https://github.com/pes7/Telegram-Bots-Library/wiki/Main-Interfaces)
