@@ -48,3 +48,4 @@ Inteface of all commands.
         string Description { get; set; }
     }
 ```
+[Next Page](https://github.com/pes7/Telegram-Bots-Library/wiki/Interesting-Classes)
