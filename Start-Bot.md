@@ -24,4 +24,4 @@ Yes, some modules have their own commands.
 Bot.Start();
 ```
 
-[Next Page](https://github.com/pes7/Telegram-Bots-Library/wiki/Commands-Creating#first-of-all)
+[Next Page](https://github.com/pes7/Telegram-Bots-Library/wiki/Create-your-own-BotBase)
