@@ -17,6 +17,15 @@ Action<Telegram.Bot.Types.Message, IBot, List<ArgC>> act, //Action of command
  string descr = null, //Description of command
  bool clearcommand = true) //Clear command after input or nope
 ```
+## We have some base Type of Access to Commands:
+```c#
+    public enum TypeOfAccess{
+        Public,
+        Hide,
+        Admin,
+        Named
+    }
+```
 ### 1. (command from module)
 ```c#
 Bot.SynkCommands.Add(new SynkCommand(new WebmModule().WebmFuncForBot, new List<string>()
