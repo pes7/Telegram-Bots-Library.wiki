@@ -93,3 +93,5 @@ Bot.SynkCommands.Add(new SynkCommand((Telegram.Bot.Types.Message ms, IBot parent
           }
       }
   ```
+
+[Next Page](https://github.com/pes7/Telegram-Bots-Library/wiki/Modules-System)
