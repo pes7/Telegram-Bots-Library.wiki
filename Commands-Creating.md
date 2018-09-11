@@ -37,7 +37,7 @@ Or
 ```c# 
 Bot.SynkCommands.Add(Bot.GetModule<FunFunc>()._ChtoEto);
 ```
-### 2. (Open Command)
+### 2. (Lamda Command)
 ```c#
 Bot.SynkCommands.Add(new SynkCommand((Telegram.Bot.Types.Message ms, IBot parent, List<ArgC> args)=> {
                 parent.Client.SendTextMessageAsync(ms.Chat.Id,"Слушаюсь, уже сплю...");
@@ -49,3 +49,24 @@ Bot.SynkCommands.Add(new SynkCommand((Telegram.Bot.Types.Message ms, IBot parent
                 "_"
             },commandName:"спать", access:TypeOfAccess.Named, descr: "Бот ложиться спать."));
 ```
+### 3. (Full command)
+``` c#
+    public class Help : SynkCommand
+      {
+          public BotBase Parent { get; set; }
+          public Help(BotBase bot) : base(Act, new List<string>() { "/help" },descr:"List of commands.") { Parent = bot; }
+          public static void Act(Message re, IBot Parent, List<ArgC> args)
+          {
+              Parent.Client.SendTextMessageAsync(re.Chat.Id,$"This bot[{Parent.Name}] was created with pes7's Bot Creator.");
+              string coms = "";
+              foreach(SynkCommand sn in Parent.SynkCommands.Where(fn=>fn.Type==TypeOfCommand.Standart && fn.CommandLine.First() != "Default"))
+              {
+                  if(sn.Description != null)
+                      coms += $"\n{sn.CommandLine.First()} - {sn.Description}";
+                  else
+                      coms += $"\n{sn.CommandLine.First()}";
+              }
+              Parent.Client.SendTextMessageAsync(re.Chat.Id, $"Commands: {coms}");
+          }
+      }
+  ```
